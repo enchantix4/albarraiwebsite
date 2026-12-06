@@ -174,3 +174,6 @@ Licence: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/). Textures 1K JP
 
 - Jukebox by Rescue3D Assets, CC BY 4.0, https://sketchfab.com/3d-models/jukebox-188e71ce378f4b6786054d9f74dd3a25
 - White-Tailed Deer Skull With Antlers by RISD Nature Lab, CC BY 4.0, https://sketchfab.com/3d-models/white-tailed-deer-skull-with-antlers-29bccce82a184e93bea39933d33b4760 (simplified)
+
+## Music
+- BUCK UP by Alba Rari, official master, used with the artist's permission.
